@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snapvio – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f4f6ff;
+      color: #1e293b;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+      padding: 52px 24px 44px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      width: 480px; height: 480px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+      top: -180px; right: -80px;
+      pointer-events: none;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      width: 280px; height: 280px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+      bottom: -100px; left: -40px;
+      pointer-events: none;
+    }
+
+    .header-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px; height: 68px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 18px;
+      margin-bottom: 18px;
+      position: relative; z-index: 1;
+    }
+
+    .header-icon svg { width: 36px; height: 36px; }
+
+    header h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      position: relative; z-index: 1;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.82;
+      position: relative; z-index: 1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 20px;
+      padding: 5px 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-top: 16px;
+      position: relative; z-index: 1;
+    }
+
+    .badge svg { width: 13px; height: 13px; }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 4px 16px rgba(99,102,241,0.07);
+      padding: 32px 36px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(99,102,241,0.08);
+    }
+
+    .card:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px; height: 30px;
+      background: #ede9fe;
+      border-radius: 8px;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    p {
+      font-size: 0.93rem;
+      color: #475569;
+      margin-bottom: 10px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 4px;
+    }
+
+    ul li {
+      font-size: 0.9rem;
+      color: #475569;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 9px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #818cf8;
+      opacity: 0.5;
+    }
+
+    .highlight-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: #166534;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .highlight-box svg {
+      width: 16px; height: 16px;
+      flex-shrink: 0; margin-top: 2px;
+      color: #16a34a;
+    }
+
+    .zero-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: #1e40af;
+      font-weight: 500;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .zero-box svg {
+      width: 16px; height: 16px;
+      flex-shrink: 0; margin-top: 2px;
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+    }
+
+    .perm-table tr {
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .perm-table tr:last-child { border-bottom: none; }
+
+    .perm-table td {
+      padding: 11px 8px;
+      font-size: 0.88rem;
+      vertical-align: top;
+    }
+
+    .perm-table td:first-child {
+      width: 160px;
+      font-weight: 600;
+      color: #6366f1;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.8rem;
+      padding-top: 13px;
+      white-space: nowrap;
+    }
+
+    .perm-table td:last-child { color: #475569; }
+
+    code {
+      background: #ede9fe;
+      color: #6366f1;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.83em;
+    }
+
+    .control-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .control-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      color: #475569;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .control-item svg {
+      width: 14px; height: 14px;
+      color: #6366f1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .security-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .security-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.88rem;
+      color: #475569;
+    }
+
+    .security-item svg {
+      width: 14px; height: 14px;
+      color: #22c55e;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    footer strong { color: #64748b; }
+
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      header h1 { font-size: 1.65rem; }
+      .control-grid { grid-template-columns: 1fr; }
+      .perm-table td:first-child { width: 120px; font-size: 0.72rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+      <circle cx="12" cy="13" r="4"/>
+    </svg>
+  </div>
+  <h1>Snapvio</h1>
+  <p>Instant Screenshot Capture &amp; Statistics for Chrome</p>
+  <div class="badge">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    Privacy Policy
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Introduction -->
+  <div class="card">
+    <h2><span class="section-icon">📋</span>Introduction</h2>
+    <div class="highlight-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      Snapvio does not collect, transmit, or share any personal data with anyone.
+    </div>
+    <p>Snapvio is a browser extension for capturing screenshots. Your privacy is important to us. This policy explains what data Snapvio handles, how it is stored, and what rights you have.</p>
+  </div>
+
+  <!-- Data Stored Locally -->
+  <div class="card">
+    <h2><span class="section-icon">💾</span>Data Stored Locally</h2>
+    <div class="zero-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      All data is stored exclusively on your device using <code>chrome.storage.local</code>. Nothing leaves your browser.
+    </div>
+    <ul>
+      <li>Screenshot images (PNG, JPEG, or WebP) captured only when you explicitly click the capture button</li>
+      <li>Page metadata for each screenshot: page URL, page title, domain name, file size, dimensions, and timestamp</li>
+      <li>Aggregated usage statistics: screenshot count, format breakdown, top domains, activity heatmap — all computed and stored locally</li>
+      <li>Your preferences: default format, quality, filename template, save destination, theme, language, history limit, and auto-cleanup interval</li>
+    </ul>
+  </div>
+
+  <!-- Data NOT Collected -->
+  <div class="card">
+    <h2><span class="section-icon">🚫</span>Data NOT Collected</h2>
+    <ul>
+      <li>No personal information (name, email, account, or identity)</li>
+      <li>No browsing history, visited URLs, or web activity beyond the page you explicitly screenshot</li>
+      <li>No data is ever sent to external servers, APIs, or cloud services</li>
+      <li>No analytics, telemetry, crash reports, or usage tracking of any kind</li>
+      <li>No third-party SDKs, ad networks, or data brokers</li>
+      <li>No cookies, fingerprinting, or cross-site tracking</li>
+    </ul>
+  </div>
+
+  <!-- How Data Is Stored -->
+  <div class="card">
+    <h2><span class="section-icon">🔐</span>How Data Is Stored</h2>
+    <p>All data resides in <code>chrome.storage.local</code>, a sandboxed storage area accessible only to this extension. Data is never synced to any cloud or shared with other extensions.</p>
+    <p>You can configure history limits and automatic cleanup in Settings. Uninstalling the extension permanently deletes all stored data.</p>
+  </div>
+
+  <!-- Permissions -->
+  <div class="card">
+    <h2><span class="section-icon">🔑</span>Permissions &amp; Their Purpose</h2>
+    <table class="perm-table">
+      <tr>
+        <td>activeTab</td>
+        <td>Captures the visible area of the current tab only when you click the screenshot button. No background access to any tab.</td>
+      </tr>
+      <tr>
+        <td>storage</td>
+        <td>Stores your screenshot history, statistics, and settings locally on your device.</td>
+      </tr>
+      <tr>
+        <td>downloads</td>
+        <td>Saves screenshot files to your Downloads folder when you choose to download.</td>
+      </tr>
+      <tr>
+        <td>alarms</td>
+        <td>Runs a daily background task to clean up old history entries based on your auto-cleanup settings.</td>
+      </tr>
+      <tr>
+        <td>offscreen</td>
+        <td>Creates a temporary off-screen document to convert image formats (PNG/JPEG/WebP) using Canvas API. No web page access.</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Your Control -->
+  <div class="card">
+    <h2><span class="section-icon">🎛️</span>Your Control Over Data</h2>
+    <div class="control-grid">
+      <div class="control-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+        Delete any individual screenshot from the History tab at any time
+      </div>
+      <div class="control-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/></svg>
+        Clear all history with one click in the History tab
+      </div>
+      <div class="control-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+        Set a history limit (10, 50, 100, or unlimited entries) in Settings
+      </div>
+      <div class="control-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Enable auto-cleanup to delete entries older than 7, 14, 30, or 90 days
+      </div>
+      <div class="control-item" style="grid-column: 1 / -1;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M8 6V4h8v2"/></svg>
+        Uninstall the extension to permanently remove all data from your device
+      </div>
+    </div>
+  </div>
+
+  <!-- Security -->
+  <div class="card">
+    <h2><span class="section-icon">🛡️</span>Security</h2>
+    <div class="security-list">
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No remote code execution
+      </div>
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No <code>eval()</code> or dynamic code loading
+      </div>
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No external script loading
+      </div>
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        No content scripts injected into web pages
+      </div>
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        All code is bundled locally within the extension
+      </div>
+      <div class="security-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Only the minimum permissions required for functionality are requested
+      </div>
+    </div>
+  </div>
+
+  <!-- Children's Privacy -->
+  <div class="card">
+    <h2><span class="section-icon">👶</span>Children's Privacy</h2>
+    <p>Snapvio does not knowingly collect any data from children. Since no personal data is collected from any user, the extension is safe for users of all ages.</p>
+  </div>
+
+  <!-- Changes -->
+  <div class="card">
+    <h2><span class="section-icon">📝</span>Changes to This Policy</h2>
+    <p>If this policy is updated, the changes will be reflected in a new version of the extension. The effective date at the top of this policy will be updated accordingly.</p>
+  </div>
+
+</div>
+
+<footer>
+  <strong>Snapvio – Instant Screenshot Capture &amp; Statistics for Chrome</strong><br>
+  Last updated: March 2026 &nbsp;·&nbsp; Zero data collection &nbsp;·&nbsp; 100% local &nbsp;·&nbsp; No account required
+</footer>
+
+</body>
+</html>
